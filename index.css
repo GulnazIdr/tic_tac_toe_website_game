@@ -1,0 +1,10 @@
+#tic-tac-toe td{
+    width: 170px;
+    height: 170px;
+    border: 1px solid black;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    background-color: beige;
+    align-items: center;
+}
